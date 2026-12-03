@@ -28,24 +28,24 @@ body.escurecer::before {
     z-index: 998;
 }
 
-.header-mobile {
+header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-bottom: 2rem;
 }
 
-.header-mobile button {
+header button {
     border: none;
     background: none;
     width: fit-content;
     cursor: pointer;
 }
 
-.header-mobile nav {
+header nav.mobile {
     position: fixed;
     background-color: var(--almost-white);
-    right: 0;
+    right: -16rem;
     top: 0;
     height: 100vh;
     width: 16rem;

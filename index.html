@@ -11,12 +11,24 @@
     <title>W. Notícias</title>
 </head>
 <body>
-    <header class="header-mobile">
+    <header >
         <img src="./assets/images/logo.svg" alt="Logo do site de notícias W.">
 
         <button aria-label="Abrir menu">
             <img src="./assets/images/icon-menu.svg" alt="Ícone de menu hambúrguer">
         </button>
+
+
+        <nav class="desktop">
+            <button aria-label="Fechar menu">
+                <img src="./assets/images/icon-menu-close.svg" alt="Ícone de X para fechar menu">
+            </button>
+            <a href="#">Home</a>
+            <a href="#">Novo</a>
+            <a href="#">Popular</a>
+            <a href="#">Trending</a>
+            <a href="#">Categories</a>  
+        </nav>
 
         <nav>
             <button aria-label="Fechar menu">
@@ -30,9 +42,16 @@
         </nav>
     </header>
 
+   
     <main>
         <section class="primeira-secao">
-            <img src="./assets/images/image-web-3-mobile.jpg" alt="Ilustração colorida representando a Web 3.0">
+            <picture>
+
+                source media="(min-width: 700px)" srcset="./assets/images/image-web-3-desktop.jpg">
+                <img src="./assets/images/image-web-3-mobile.jpg" alt="Ilustração colorida representando a Web 3.0">
+            </picture>
+
+
             <h1>O futuro brilhante da Web 3.0?</h1>
             <p>Nós mergulhamos na próxima evolução da web que afirma devolver o poder das plataformas para as mãos das pessoas. Mas será que realmente está cumprindo sua promessa?</p>
             <button>Ler Mais</button>
