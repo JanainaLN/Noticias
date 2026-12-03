@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,20 +7,20 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <title>W. Noticias</title>
+    <script src="./script.js" defer></script>
+    <title>W. Notícias</title>
 </head>
-<body class="menu-open">
-    <header>
-        <img src="./assets/images/logo.svg" alt="Logo do site de noticias W." >
+<body>
+    <header class="header-mobile">
+        <img src="./assets/images/logo.svg" alt="Logo do site de notícias W.">
 
-        <button>
-            <img src="./assets/images/icon-menu.svg" alt="Icone de menu hamburguer">
+        <button aria-label="Abrir menu">
+            <img src="./assets/images/icon-menu.svg" alt="Ícone de menu hambúrguer">
         </button>
 
         <nav>
-
-            <button>
-                <img src="./assets/images/icon-menu-close.svg" alt="Icone de X para fechar menu">
+            <button aria-label="Fechar menu">
+                <img src="./assets/images/icon-menu-close.svg" alt="Ícone de X para fechar menu">
             </button>
             <a href="#">Home</a>
             <a href="#">Novo</a>
@@ -30,23 +30,23 @@
         </nav>
     </header>
 
-        <main>
-            <section class="primeira-secao">
-                <img src="./assets/images/image-web-3-mobile.jpg" alt="icone de puzzle colorido">
-                <h1>O futori brilhante da Web 3.0?</h1>
-                <p>Nós mergulhamos na próxima evolução da web que afirmma devolver o poder das plataformas para as mãos das pessoas. Mas será que realmente está cumprindo sua promessa?</p>
-                <button>Ler Mais</button>
-            </section>
+    <main>
+        <section class="primeira-secao">
+            <img src="./assets/images/image-web-3-mobile.jpg" alt="Ilustração colorida representando a Web 3.0">
+            <h1>O futuro brilhante da Web 3.0?</h1>
+            <p>Nós mergulhamos na próxima evolução da web que afirma devolver o poder das plataformas para as mãos das pessoas. Mas será que realmente está cumprindo sua promessa?</p>
+            <button>Ler Mais</button>
+        </section>
 
-            <section class="segunda-secao">
-                <h2>Novo</h2>
+        <section class="segunda-secao">
+            <h2>Novo</h2>
 
-               <div class="margin-border-padding">
+            <div class="bb mb pb">
                 <h3>Hidrogênio VS Carros Elétricos</h3>
                 <p>Os carros movidos a hidrogênio alguma vez alcançarão os veículos elétricos?</p>
-                </div>
+            </div>
 
-            <div class="margin-border-padding">
+            <div class="bb mb pb">
                 <h3>A arte gerada por IA</h3>
                 <p>Quais são os possíveis efeitos adversos da geração de imagens por IA sob demanda?</p>
             </div>
@@ -55,37 +55,36 @@
                 <h3>O VC Funding está esgotado?</h3>
                 <p>O financiamento privado por empresas de capital de risco caiu 50%.</p>
             </div>
-            </section>
+        </section>
 
-            <section class="terceira-secao">
+        <section class="terceira-secao">
+            <div>
+                <img src="./assets/images/image-retro-pcs.jpg" alt="Imagem de computadores antigos">
                 <div>
-                    <img src="./assets/images/image-retro-pcs.jpg" alt="Imagem de computadores antigos">
-
-                    <div>
-                        <strong>01</strong>
-                        <h2>Revivendo PCs antigos</h2>
-                        <p>E se PCs antigos pudessem receber peças modernas?</p>
-                    </div>
+                    <strong>01</strong>
+                    <h2>Revivendo PCs antigos</h2>
+                    <p>E se PCs antigos pudessem receber peças modernas?</p>
                 </div>
+            </div>
 
+            <div>
+                <img src="./assets/images/image-top-laptops.jpg" alt="Imagem de laptop">
                 <div>
-                    <img src="./assets/images/image-top-laptops.jpg" alt="Imagem de laptop">
-                    <div>
-                        <strong>02</strong>
-                        <h2>Top 10 laptops de 2024</h2>
-                        <p>Nossas melhores escolhas para diversas necessidades.</p>
-                    </div>
+                    <strong>02</strong>
+                    <h2>Top 10 laptops de 2024</h2>
+                    <p>Nossas melhores escolhas para diversas necessidades.</p>
                 </div>
-                <div>
-                    <img src="./assets/images/image-gaming-growth.jpg" alt="Imagem de um controle de video game">
-                    <div>
-                        <strong>03</strong>
-                        <h2>O Crescimento dos Jogos</h2>
-                        <p>Como a pandemia tem gerado novas oportunidades.</p>
-                    </div>
-                </div>
+            </div>
 
-            </section>
-        </main>
+            <div>
+                <img src="./assets/images/image-gaming-growth.jpg" alt="Imagem de um controle de videogame">
+                <div>
+                    <strong>03</strong>
+                    <h2>O Crescimento dos Jogos</h2>
+                    <p>Como a pandemia tem gerado novas oportunidades.</p>
+                </div>
+            </div>
+        </section>
+    </main>
 </body>
 </html>

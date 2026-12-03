@@ -7,7 +7,7 @@
 }
 
 :root {
-    --almost-white: #FFFD;
+    --almost-white: #FFFDFA;
     --dark-blue: #00001A;
     --gunmetal: #5E607A;
     --vermillion: #F15D51;
@@ -20,14 +20,12 @@ body {
     background-color: var(--almost-white);
 }
 
-body.menu-open {
+body.escurecer::before {
     content: "";
-    position:fixed;
-    height: 100%;
-    width: 100%;
-    background-color:rgba(0, 0, 26, 0.5);
-    top:0%;
-    left:0%;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 26, 0.5);
+    z-index: 998;
 }
 
 .header-mobile {
@@ -41,6 +39,7 @@ body.menu-open {
     border: none;
     background: none;
     width: fit-content;
+    cursor: pointer;
 }
 
 .header-mobile nav {
@@ -50,13 +49,18 @@ body.menu-open {
     top: 0;
     height: 100vh;
     width: 16rem;
-    z-index:999;
+    z-index: 999;
 
-    display: flex;
+    display: none;
     flex-direction: column;
     padding: 1.5rem;
     gap: 1.5rem;
-    display: none;
+
+    transition: 0.7s;
+}
+
+body.menu-open .header-mobile nav {
+    display: flex;
 }
 
 .header-mobile nav button {
@@ -69,7 +73,6 @@ body.menu-open {
     color: var(--dark-blue);
     font-size: 1.125rem;
     line-height: 1.5rem;
-    
 }   
 
 .primeira-secao {
@@ -104,7 +107,8 @@ body.menu-open {
     font-weight: 700;
     font-size: 0.875rem;
     letter-spacing: 0.275rem;
-    line-height: 1.5rem;   
+    line-height: 1.5rem;
+    cursor: pointer;
 }
 
 .segunda-secao {
@@ -113,15 +117,15 @@ body.menu-open {
     padding: 1.5rem 1.1rem;
 }
 
-.bb{
+.bb {
     border-bottom: 1px solid var(--gunmetal);
 }
 
-.mb{
+.mb {
     margin-bottom: 1.75rem;
 }
 
-.pb{
+.pb {
     padding-bottom: 1.75rem;
 }
 
@@ -132,7 +136,7 @@ body.menu-open {
     margin-bottom: 2.2rem;
 }   
 
-.segunda-secao h3{
+.segunda-secao h3 {
     color: var(--almost-white);
     font-size: 1.25rem;
     line-height: 1.5rem;
@@ -170,30 +174,7 @@ body.menu-open {
     line-height: 1.5rem;
     margin-block: 0.6rem;
 }
-.terceira-secao > div {
-    display: flex;
-    align-items: center;
-    gap: 1.5rem;
-    margin-bottom: 2rem;
-}
 
-.terceira-secao img {
-    max-width: 6.25rem;
-}
-
-.terceira-secao strong {
-    color: var(--silver);
-    font-size: 2rem;
-    line-height: 100%;
-}
-
-.terceira-secao h2 {
-    color: var(--dark-blue);
-    font-size: 1.125rem;
-    font-weight: 800;
-    line-height: 1.5rem;
-    margin-block: 0.6rem;
-}
 .terceira-secao p {
     font-size: 0.9375rem;
     line-height: 1.625rem;
