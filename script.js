@@ -1,16 +1,13 @@
-const botaoAbrir = document.querySelector("header > button");
-const botaoFechar = document.querySelector("header nav button");
-
+const botaoAbrir = document.querySelector(".btn-abrir");
+const botaoFechar = document.querySelector(".btn-fechar");
 const body = document.querySelector("body");
-const nav = document.querySelector("header nav");
+const nav = document.querySelector(".nav-menu");
 
-console.log(body)
-botaoAbrir.addEventListener("click", abrirMenu)
-botaoFechar.addEventListener("click", fecharMenu)
+botaoAbrir.addEventListener("click", abrirMenu);
+botaoFechar.addEventListener("click", fecharMenu);
 
 function abrirMenu() {
     body.classList.add("escurecer");
-
     nav.classList.add("abrir");
 }
 

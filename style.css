@@ -33,7 +33,6 @@ header {
     justify-content: space-between;
     align-items: center;
     margin-bottom: 2rem;
-
     max-width: 1110px;
     margin-inline: auto;
 }
@@ -45,7 +44,7 @@ header button {
     cursor: pointer;
 }
 
-header nav.mobile {
+header .nav-menu {
     position: fixed;
     background-color: var(--almost-white);
     right: -16rem;
@@ -54,39 +53,35 @@ header nav.mobile {
     width: 16rem;
     z-index: 999;
 
-    display: none;
+    display: flex;
     flex-direction: column;
     padding: 1.5rem;
     gap: 1.5rem;
 
-    transition: 0.7s;
+    transition: right 0.4s ease-in-out;
 }
 
-
-header nav.mobile.abrir{
+header .nav-menu.abrir {
     right: 0;
 }
-header nav button {
+
+header .nav-menu button {
     align-self: flex-end;
     margin-bottom: 4rem;
 }
 
-header .mobile a {
+header .nav-menu a {
     text-decoration: none;
     color: var(--dark-blue);
     font-size: 1.125rem;
     line-height: 1.5rem;
 }   
 
-
-header .desktop{
-    display: none;
-}
-
-main{
+main {
     max-width: 1110px;
     margin-inline: auto;
 }
+
 .primeira-secao {
     margin-bottom: 4rem;
 }
@@ -94,6 +89,7 @@ main{
 .primeira-secao img {
     width: 100%;
     margin-bottom: 1.5rem;
+    display: block;
 }
 
 .primeira-secao h1 {
@@ -121,6 +117,11 @@ main{
     letter-spacing: 0.275rem;
     line-height: 1.5rem;
     cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.primeira-secao button:hover {
+    background-color: var(--dark-blue);
 }
 
 .segunda-secao {
@@ -162,11 +163,16 @@ main{
     line-height: 1.625rem;
 }
 
+.terceira-secao {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
 .terceira-secao > div {
     display: flex;
     align-items: center;
     gap: 1.5rem;
-    margin-bottom: 2rem;
 }
 
 .terceira-secao img {
@@ -185,6 +191,12 @@ main{
     font-weight: 800;
     line-height: 1.5rem;
     margin-block: 0.6rem;
+    transition: color 0.2s;
+}
+
+.terceira-secao h2:hover {
+    color: var(--vermillion);
+    cursor: pointer;
 }
 
 .terceira-secao a {
@@ -197,70 +209,75 @@ main{
     color: var(--gunmetal);
 }
 
-@media(min-width:1110){
-    header > button {
+@media (min-width: 1110px) {
+    header > .btn-abrir {
         display: none;
     }
 
-    header .desktop{
-        display: flex;
+    header .nav-menu {
+        position: static;
+        height: auto;
+        width: auto;
+        background-color: transparent;
+        flex-direction: row;
+        padding: 0;
         gap: 2.5rem;
     }
 
-    header .desktop a{
-        font-size: 0.9375rem;
-        text-decoration: none;
-        line-height: 1.625rem;
-        color: var(--gunmetal)
+    header .nav-menu .btn-fechar {
+        display: none;
     }
 
-    header .desktop a:hover{
+    header .nav-menu a {
+        font-size: 0.9375rem;
+        line-height: 1.625rem;
+        color: var(--gunmetal);
+        transition: color 0.2s;
+    }
+
+    header .nav-menu a:hover {
         color: var(--vermillion);
     }
 
-    main{
+    main {
         display: grid;
-        grid-template-columns: 1fr 1fr 1fr;
-        gap: 1.75rem;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
     }
 
-    .primeira-secao{
-        grid-column: 1/3;
+    .primeira-secao {
+        grid-column: 1 / 3;
+        margin-bottom: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .primeira-secao picture {
+        width: 100%;
+    }
+
+    .conteudo-principal {
         display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 1.75rem;
+        gap: 2rem;
+        margin-top: 1.5rem;
     }
 
-    .primeira-secao picture{
-        grid-column: 1 / 3;
-    }
-
-    .primeira-secao img{
-        grid-column: 1 / 3;
-    }
-
-    .primeira-secao h1{
+    .primeira-secao h1 {
         font-size: 3.5rem;
+        margin-bottom: 0;
     }
 
-    .primeira-secao button::hover{
-        background-color: var(--dark-blue);
-        cursor: pointer;
-    }
-
-    .segunda-secao h2{
-        font-size: 2.5rem;
+    .segunda-secao {
+        grid-column: 3 / 4;
+        margin-bottom: 0;
     }
 
     .terceira-secao {
-        display: flex;
-        grid-column: 1/4;
+        grid-column: 1 / 4;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        margin-top: 2rem;
     }
-
-    .terceira-secao h2::hover{
-        color: var(--vermillion);
-        cursor: pointer;
-
-    }
-
 }
